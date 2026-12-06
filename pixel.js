@@ -1,8 +1,3 @@
-/*
-  CRUMB & CO. — META PIXEL LOADER
-  Loads the official browser Pixel only when a numeric Pixel ID is configured.
-  Every page sends PageView. Other events are fired by app.js at user actions.
-*/
 (function () {
   'use strict';
 
