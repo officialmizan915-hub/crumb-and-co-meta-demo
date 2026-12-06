@@ -3,7 +3,7 @@
   Replace the placeholder below with your own numeric Meta Pixel ID.
   Example format only: '123456789012345' (do not use this example as an ID).
 */
-window.META_PIXEL_ID = <!-- Meta Pixel Code -->
+window.META_PIXEL_ID = '1750813363136466';
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
